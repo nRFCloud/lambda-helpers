@@ -34,7 +34,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@bifravst/prettier-config": "2.0.8",
+    "@bifravst/prettier-config": "2.0.9",
     "@swc/core": "1.16.30",
     "@types/aws-lambda": "8.10.164",
     "@types/node": "26.6.11",
